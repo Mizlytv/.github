@@ -9,7 +9,6 @@ Mizly puts your Plex, Jellyfin, Emby and Silo libraries together, and plays them
 | Windows | [Mizly-win-x64.exe](https://github.com/Mizlytv/mizly-desktop/releases/latest/download/Mizly-win-x64.exe) | [mizly-desktop](https://github.com/Mizlytv/mizly-desktop) |
 | Android and Android TV | [mizly.apk](https://github.com/Mizlytv/Mizly-android/releases/download/test/mizly.apk) | [Mizly-android](https://github.com/Mizlytv/Mizly-android) |
 | Linux | [AppImage](https://github.com/Mizlytv/mizly-desktop/releases/latest/download/Mizly-linux-x86_64.AppImage) or [.deb](https://github.com/Mizlytv/mizly-desktop/releases/latest/download/Mizly-linux-amd64.deb) | [mizly-desktop](https://github.com/Mizlytv/mizly-desktop) |
-| Your own server | [How to install it](https://github.com/Mizlytv/Mizly#run-the-site) | [Mizly](https://github.com/Mizlytv/Mizly) |
 
 Found a bug, or missing something? [Open an issue](https://github.com/Mizlytv/Mizly/issues/new) and say which device and which media server you use.
 
